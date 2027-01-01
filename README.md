@@ -11,5 +11,5 @@
 <br />
 
 <!-- claude-code:start -->
-<img src="https://raw.githubusercontent.com/alex28042/alex28042/main/assets/claude-code.svg?v=f7376a54df" width="100%" alt="Claude Code: 10.63M lines written since Aug 12, 2026 · 18-day streak. Languages, last 30 days: TypeScript 29%, Python 16%, Swift 14%, Rust 12%, Kotlin 11%, Other 18%" />
+<img src="https://raw.githubusercontent.com/alex28042/alex28042/main/assets/claude-code.svg?v=bf1fba3469" width="100%" alt="Claude Code: 11.09M lines written since Aug 12, 2026 · 18-day streak. Languages, last 30 days: TypeScript 28%, Python 16%, Swift 14%, Kotlin 13%, Rust 12%, Other 17%" />
 <!-- claude-code:end -->
